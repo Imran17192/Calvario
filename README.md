@@ -2,6 +2,14 @@
 
 Welcome to **Calvario**, a strategic game inspired by Stellaris, but with a twist! A pirate-themed island conquests. Engage in battles, build your empire, and dominate the high sees in this thrilling adventure!
 
+## About the Project
+
+Calvario was built in the **Software Engineering Lab (Softwaretechnik-Praktikum), University of Kassel, summer 2024** by an 8-person team ("Spiderbyte") working in **Scrum** across four releases (April–August 2024) for an external customer. The client connects to a game server provided by the university.
+
+**My role (Imran Siddique):** Product Owner in the first release – gathering requirements, coordinating with the customer and prioritizing the backlog – and developer in the following releases.
+
+**Tech stack:** Java 21 · JavaFX · FulibFx · RxJava · Retrofit · Dagger · JUnit · Mockito · Gradle · GitHub Actions (CI)
+
 ## Features
 
 - **Real-Time Online Multiplayer:** Compete against other players in real-time across different worlds!
